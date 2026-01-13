@@ -1,0 +1,63 @@
+def fibonacci(n):
+    """Calculate nth Fibonacci number using dynamic programming."""
+    if n <= 0:
+        return 0
+    elif n == 1:
+        return 1
+    else:
+        a, b = 0, 1
+        for i in range(2, n + 1):
+            a, b = b, a + b
+        return b
+
+def factorial(n):
+    """Calculate factorial of n."""
+    if n <= 1:
+        return 1
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+
+class TextAnalyzer:
+    def __init__(self, text):
+        self.text = text
+        self.words = text.split()
+        
+    def word_count(self):
+        return len(self.words)
+        
+    def char_count(self):
+        return len(self.text)
+        
+    def average_word_length(self):
+        if not self.words:
+            return 0
+        return sum(len(word) for word in self.words) / len(self.words)
+        
+    def analyze(self):
+        return {
+            'words': self.word_count(),
+            'chars': self.char_count(),
+            'avg_word_len': self.average_word_length()
+        }
+
+# Example usage
+if __name__ == "__main__":
+    text = "This is a sample text for analysis."
+    analyzer = TextAnalyzer(text)
+    results = analyzer.analyze()
+    print(f"Analysis results: {results}")
+    
+    # Calculate some Fibonacci numbers
+    fib_numbers = [fibonacci(i) for i in range(10)]
+    print(f"First 10 Fibonacci numbers: {fib_numbers}")
+    
+    # Calculate factorials
+    factorials = [factorial(i) for i in range(8)]
+    print(f"Factorials 0-7: {factorials}")
+
+# This code demonstrates structured programming patterns
+# with consistent indentation, repetitive function calls,
+# and algorithmic content that should exhibit different
+# fractal properties compared to natural language text.

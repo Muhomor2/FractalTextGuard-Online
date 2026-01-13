@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "FractalTextGuard-Online: Research Platform for Fractal Text Analysis"
+authors:
+  - family-names: "Chechelnitsky"
+    given-names: "Igor"
+    orcid: "https://orcid.org/0009-0007-4607-1946"
+    affiliation: "Independent Researcher, Ashkelon, Israel"
+version: 0.1.0
+doi: 10.5281/zenodo.XXXXX
+date-released: 2026-01-13
+url: "https://github.com/Muhomor2/FractalTextGuard-Online"
+license: Custom
+repository-code: "https://github.com/Muhomor2/FractalTextGuard-Online"
+abstract: >
+  FractalTextGuard-Online is a research and educational platform layer for 
+  FractalTextGuard Core. It provides a FastAPI-based interface, a minimal Web UI, 
+  and a benchmark runner for studying text structure using fractal and long-range 
+  dependence metrics (DFA/Hurst/LRD), entropy and repetition proxies. The platform 
+  intentionally isolates the offline Core via subprocess for security and reproducibility.
+keywords:
+  - fractal analysis
+  - detrended fluctuation analysis
+  - Hurst exponent
+  - long-range dependence
+  - text analysis
+  - computational linguistics
+  - research software
+references:
+  - type: software
+    title: "FractalTextGuard Core"
+    authors:
+      - family-names: "Chechelnitsky"
+        given-names: "Igor"
+    doi: 10.5281/zenodo.18207859

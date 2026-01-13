@@ -1,0 +1,1 @@
+This is a deliberately short text sample. It contains insufficient tokens for reliable fractal analysis. DFA requires hundreds to thousands of data points for stable Hurst exponent estimation. This sample should trigger WARNING status and demonstrate the tool's honest reporting of uncertainty on short inputs.

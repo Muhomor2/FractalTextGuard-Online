@@ -1,0 +1,49 @@
+{
+  "title": "FractalTextGuard-Online: Research Platform for Fractal Text Analysis (API/UI/Benchmarks)",
+  "description": "FractalTextGuard-Online is a research and educational platform layer for FractalTextGuard Core. It provides a FastAPI-based interface, a minimal Web UI, and a benchmark runner for studying text structure using fractal and long-range dependence metrics (DFA/Hurst/LRD), entropy and repetition proxies. The platform intentionally isolates the offline Core via subprocess for security and reproducibility.\n\n⚠️ Research-only: not suitable for high-stakes decisions (academic integrity, legal/forensic use).\n⚠️ Unstable on short texts (< ~1000 tokens): expect wide uncertainty and higher false positives/negatives.\n⚠️ Risk of false positives for neurodivergent writing styles and non-native speakers.\n⚠️ No data storage by default; intended for local or controlled deployments.\n\nCore dependency (related work): FractalTextGuard Core (Zenodo DOI: 10.5281/zenodo.18207859)",
+  "version": "0.1.0",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Chechelnitsky, Igor",
+      "affiliation": "Independent Researcher, Ashkelon, Israel",
+      "orcid": "0009-0007-4607-1946"
+    }
+  ],
+  "keywords": [
+    "fractal analysis",
+    "DFA",
+    "detrended fluctuation analysis",
+    "Hurst exponent",
+    "long-range dependence",
+    "LRD",
+    "text analysis",
+    "computational linguistics",
+    "research software",
+    "AI text detection research"
+  ],
+  "license": "other-open",
+  "language": "eng",
+  "subjects": [
+    {
+      "term": "Computer science",
+      "identifier": "http://id.loc.gov/authorities/subjects/sh89003285"
+    },
+    {
+      "term": "Information theory",
+      "identifier": "http://id.loc.gov/authorities/subjects/sh85066289"
+    },
+    {
+      "term": "Computational linguistics",
+      "identifier": "http://id.loc.gov/authorities/subjects/sh90001129"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18207859",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Non-commercial research and educational use. Commercial use requires explicit permission. See LICENSE.md for details."
+}
