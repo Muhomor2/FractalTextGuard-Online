@@ -1,0 +1,14 @@
+{
+  "title": "FractalTextGuard-Online",
+  "upload_type": "software",
+  "description": "FractalTextGuard-Online is a research and educational platform layer for FractalTextGuard Core (offline). It provides a FastAPI interface, minimal Web UI, and a benchmark runner.",
+  "creators": [
+    {
+      "name": "Chechelnitsky, Igor",
+      "affiliation": "Independent Researcher, Ashkelon, Israel",
+      "orcid": "0009-0007-4607-1946"
+    }
+  ],
+  "keywords": ["fractal analysis", "DFA", "Hurst exponent", "LRD", "text metrics"],
+  "license": "other-open"
+}
